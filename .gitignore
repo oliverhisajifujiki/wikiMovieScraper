@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data files
+*.csv
+*.tsv
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+.DS_Store
